@@ -40,11 +40,11 @@
 - **Unit Tests (`tests/test_tools_and_guardrails.py`):** **45/45 passed** (`pytest -v`).
 - **Upgraded 40-Question Dataset (`data/eval_dataset.json`):** 15 SQL (including chart-only `SQL-14` & `SQL-15`), 15 RAG, 5 Hybrid, 5 Traps.
 - **Final Clean Rerun Results (`evals/*_final.json`; historical files untouched; `gemini-3.1-flash-lite` ref. pricing `$0.25/1M` in, `$1.50/1M` out; paced at `9 RPM`, `burst=1`, `timeout=90s`, serialized RAGAS `max_workers=1, timeout=300s`):**
-  1. **`evals/results_naive_rag_v2_final.json`** (Dense Top-5, answer-only):
-     - `total_passed`: `31/40` | `numeric_answer_hits`: `16/20 (80.0%)` | `rag_citation_hits`: `14/15 (93.3%)` (`RAG-03` hit 5× Gemini `503`; isolated retry `evals/results_naive_rag_v2_rag03_retry_final.json` passed, `5,022 in / 66 out`)
+  1. **`evals/results_naive_rag_v2_final.json` + `evals/results_naive_rag_v2_rag03_retry_final.json`** (Dense Top-5, answer-only; both raw JSONs preserved untouched):
+     - `total_passed`: **`32/40`** (`16/20` numeric, **`15/15` RAG** incl. isolated `RAG-03` retry after 5× Gemini `503`; raw unmodified main run = `31/40`, `14/15`)
      - `refusal_hits`: `1/5 (20%)` raw keyword (`TRAP-02..05` semantically refused)
-     - `net_p50 / p95`: `2.18s / 61.03s` (`wall_p50 / p95`: `6.87s / 65.24s`, `174.3s` pacing wait)
-     - **Measured cost / 1K:** **`$1.0875`** (`39` calls, `150,258 in / 3,956 out`; **`$1.1213/1K`** incl. `RAG-03` retry: `155,280 in / 4,022 out`).
+     - `net_p50 / p95`: `2.18s / 48.12s` (`wall_p50 / p95`: `6.87s / 52.91s`; raw main run = `2.18s / 61.03s` net, `6.87s / 65.24s` wall, `174.3s` pacing wait)
+     - **Measured cost / 1K:** **`$1.1213`** across all `40` queries (`155,280 in / 4,022 out`; raw `39` completed calls = `$1.0875/1K`, `150,258 in / 3,956 out`).
   2. **`evals/results_agent_v2_final.json`** (`gemini-3.1-flash-lite`, strict `answer_and_sql_result`):
      - `total_passed`: **`40/40`** | `route_hits`: **`39/40 (97.5%)`** (only `SQL-07` routed `hybrid`)
      - `numeric_answer_hits`: **`20/20 (100%)`** | `sql_result_hits`: **`20/20 (100%)`** (`0.00` avg retries)
@@ -75,7 +75,7 @@
   - Previous check returned `status=ok`, `segment_revenue: 146`, `chart_datapoints: 18`, `qdrant: 82`, `bm25_loaded: true`, `langfuse_enabled: true`, `pdfs_available: 9` (`financial_metrics` subsequently reloaded cleanly from `722` → `729` rows on 2026-12-30).
   - `POST http://localhost:8000/query/stream` (`HYB-01`) streamed the full SSE lifecycle (`input_guardrail` → `router` [`hybrid`] → parallel `rag_agent` + `sql_agent` → `synthesizer` → `grounding_verifier` [`is_grounded=true`] → `final`).
 - **README & Visuals:**
-  - `README.md`, `INTERVIEW_GUIDE.md`, and `docs/learning/` (`08`, `09`, `foundations/08`) updated with the 2026-12-30 final strict rerun metrics (`40/40` Agent v2, `35/40` Hybrid Router, `31/40` Naive RAG v2 + `RAG-03` retry, `15/40` Ollama 7B GBNF, `4/40`–`11/40` 3B Quant Ladder; measured costs `$1.0875` vs `$1.6370` vs `$1.2339` vs `$0.00`).
+  - `README.md`, `INTERVIEW_GUIDE.md`, and `docs/learning/` (`08`, `09`, `foundations/08`) updated with the 2026-12-30 final strict rerun metrics (`40/40` Agent v2, `35/40` Hybrid Router, `32/40` Naive RAG v2 incl. isolated `RAG-03` retry [raw `31/40`], `15/40` Ollama 7B GBNF, `4/40`–`11/40` 3B Quant Ladder; measured costs `$1.1213` vs `$1.6370` vs `$1.2339` vs `$0.00`).
   - `docs/langfuse_trace_waterfall.png` generated from live Langfuse Cloud v2 observations API (hybrid trace `a8fae92c89134373f0d8c275e641ac40`) and embedded under the opening paragraph of `README.md`.
 
 ---
