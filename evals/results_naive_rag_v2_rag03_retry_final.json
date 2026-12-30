@@ -1,0 +1,23 @@
+{
+  "system": "naive_dense_rag_isolated_retry",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "id": "RAG-03",
+  "type": "rag",
+  "query": "What did Apple highlight from WWDC25 in its Q3 FY2025 earnings release?",
+  "expected_pages": [
+    1
+  ],
+  "retrieved_pages": [
+    1,
+    3
+  ],
+  "passed": true,
+  "wall_latency_ms": 12789.5,
+  "rate_limit_wait_ms": 6731.77,
+  "net_latency_ms": 6057.73,
+  "gemini_input_tokens": 5022,
+  "gemini_output_tokens": 66,
+  "answer": "In its Q3 FY2025 earnings release, Apple highlighted that at WWDC25, it introduced \"a beautiful new software design that extends across all of our platforms\" and announced \"even more great Apple Intelligence features\" (AAPL_FY25_Q3_Earnings_Release.pdf p.1).",
+  "note": "Isolated retry after RAG-03 failed 5 consecutive Gemini 503 UNAVAILABLE errors in results_naive_rag_v2_final.json."
+}

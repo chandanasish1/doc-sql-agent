@@ -157,33 +157,32 @@ python -m evals.run_evals --output evals/results_hybrid_router.json --provider h
 
 ## Benchmarking Results
 
-The [Gemini Agent v2 run](evals/results_agent_v2.json) used the corrected cache and strict numerical grading. Each SQL or hybrid item required the expected numbers in both the SQL results and the final answer. Numeric result checks compare returned cells. Metric identity and narrative support need their own checks.
-
-Before the run, the three PostgreSQL data tables were refreshed from the corrected local cache in one transaction with zero vision API calls. The clean load produced 729 metric rows, 146 segment rows, and 18 chart points. Existing deployments need a clean reload or a migration because upserts can leave an old key behind when a metric is renamed.
+The final clean rerun on **2026-12-30** rebuilt PostgreSQL (`729` `financial_metrics`, `146` `segment_revenue`, `18` `chart_datapoints` from the corrected 56-file cache in one transaction, 0 VLM calls) plus Qdrant (`82` chunks) and BM25, and ran every post-patch suite to `evals/*_final.json` without overwriting any historical artifacts. All agentic runs used the strict `answer_and_sql_result` rubric (each SQL or hybrid item must contain the expected numbers in both the SQL result rows and the final answer). Hosted Gemini calls were paced at `9 RPM` (`max_bucket_size=1`, `timeout=90s`, exponential backoff up to 4 outer retries, `60s` cooldowns between Gemini suites), and RAGAS ran serialized (`RunConfig(max_workers=1, timeout=300)`).
 
 Measured on the upgraded **40-question evaluation set** (`data/eval_dataset.json`: 15 SQL including cross-quarter SUMs, QoQ %, Services share %, MIN+delta, cross-company OCF margin, and 2 chart-only `chart_datapoints` queries `SQL-14`–`SQL-15`; 15 RAG; 5 Hybrid; 5 Traps).
 
 | System Configuration | Passed | Route Acc. | Numeric Pass Rate (SQL Retries) | RAG Page Check | RAGAS (Faith / Recall) | Refusal Acc. | Net p50 / p95 | Est. Cost / 1K |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Naive RAG v2 (`gemini-3.1-flash-lite`, Dense Top-5) | 32/40 | — | 16/20 (80.0%) | 15/15 (100%) | — | 1/5 (20%)\* | 1.8s / 22.1s | \$0.72† |
-| **Agent v2** (`gemini-3.1-flash-lite`, strict)‡ | **39/40** | **39/40 (97.5%)** | **20/20 (100%, 0.00)** | **14/15 (93.33%)** | **0.9250 / 0.9561**¶ | **5/5 (100%)** | 8.37s / 72.94s | **\$1.5956**† |
-| **Hybrid Router** (`qwen2.5:3b-q8_0` router + Gemini)‡‡ | **37/40** | 36/40 (90.0%) | 17/20 (85.0%, 0.00) | **15/15 (100%)** | — (skipped) | **5/5 (100%)** | 11.3s / 61.4s | **\$1.21**† |
-| **Agent v2** (Ollama `7B`, Prompt-only JSON)\*\* | 16/40 | 22/40 (55.0%) | 6/20 (30.0%, 2.05) | 6/15 (40%) | — (skipped) | 4/5 (80%) | 26.5s / 64.3s | \$0.00 (local) |
-| **Agent v2** (Ollama `7B`, GBNF Schema)†† | 18/40 | 25/40 (62.5%) | 9/20 (45.0%, 2.00) | 4/15 (26.7%) | — (skipped) | **5/5 (100%)** | 31.4s / 76.3s | \$0.00 (local) |
+| Naive RAG v2 (`gemini-3.1-flash-lite`, Dense Top-5)\* | 31/40 | — | 16/20 (80.0%) | 14/15 (93.3%)\* | — | 1/5 (20%)† | 2.18s / 61.03s | \$1.0875‡ |
+| **Agent v2** (`gemini-3.1-flash-lite`, strict)§ | **40/40** | **39/40 (97.5%)** | **20/20 (100%, 0.00)** | **15/15 (100%)** | **0.9938 / 0.9583**¶ | **5/5 (100%)** | 8.15s / 119.09s | **\$1.6370**‡ |
+| **Hybrid Router** (`qwen2.5:3b-q8_0` router + Gemini, strict)‡‡ | 35/40 | 36/40 (90.0%) | 15/20 (75.0%, 0.00)\*\* | **15/15 (100%)** | **0.9889 / 0.9083**¶ | **5/5 (100%)** | 10.37s / 123.66s | **\$1.2339**‡ |
+| **Agent v2** (Ollama `7B`, Prompt-only JSON, historical)†† | 16/40 | 22/40 (55.0%) | 6/20 (30.0%, 2.05) | 6/15 (40.0%) | — (skipped) | 4/5 (80%) | 26.5s / 64.3s | \$0.00 (local) |
+| **Agent v2** (Ollama `7B`, GBNF Schema, strict)§§ | 15/40 | 28/40 (70.0%) | 5/20 (25.0%, 2.00) | 5/15 (33.3%) | — (skipped) | **5/5 (100%)** | 15.09s / 63.80s | \$0.00 (local) |
 
-*Naive RAG, Hybrid Router, and local Ollama, quantization, and KV-cache runs use the pre-patch cache and rubric and document retrieval and inference tradeoffs.*
+*Historical artifacts (`results_naive_rag_v2.json`, `results_agent_v2_pre_patch.json`, `results_agent_v2.json`, `results_hybrid_router.json`, `results_ollama_v2.json`, `results_ollama_gbnf_7b.json`, `results_quant_ladder.json`, and `results_kv_cache.json`) remain untouched for provenance. The legacy prompt-only Ollama `7B` row has no CLI flag after GBNF became mandatory in `src/agent/llm.py`, so it retains its pre-patch answer-only score.*
 
-- \* **Naive RAG refusal** scored `1/5` under the keyword check. The other four answers used semantically equivalent refusal wording.
-- † **Reference model API cost per 1K queries** uses $0.25 per million input tokens and $1.50 per million output tokens. It excludes RAGAS judge calls.
-  - **Naive RAG v2 (`results_naive_rag_v2.json`):** 1 LLM call/query; raw token counts were not logged, so cost is estimated via `tiktoken` (`cl100k_base`) on the actual `bm25_index.pkl` average chunk (`494.8 tok × 5`) + prompt + logged answers (`~2,518 in / 58 out` per query → **`\$0.72/1K`**).
-  - **Agent v2** used `165,302` input and `14,998` output tokens in `92` recorded Gemini calls. Amortized over 40 queries, this gives **$1.5956 per 1K**.
-  - **Hybrid Router** recorded `128,295` input and `10,804` output tokens in `51` calls, estimated at **$1.21 per 1K** in its historical run.
-- ‡ **Agent v2** passed every strict SQL and hybrid item. `SQL-07` passed both numerical checks but took the hybrid route. `RAG-15` abstained after Gemini disconnected. Net latency excludes `111.5017 s` of logged client pacing across 40 queries. Wall p50 and p95 were `14.8633 s` and `72.9402 s`.
-- **Connectivity retest.** [`RAG-15` passed on an isolated retry](evals/results_agent_v2_rag15_retry.json) and cited page 5 of Microsoft's FY2025 Q4 release. Across the full run and the retry, all 40 distinct questions passed. The table reports the original full run.
-- ‡‡ **Hybrid Router** used local `qwen2.5:3b-instruct-q8_0` for routing and Gemini for SQL generation and synthesis. Its wall p50 and p95 were `11.5 s` and `61.4 s`.
-- ¶ **RAGAS** used Gemini and CPU BGE embeddings. Faithfulness averaged `0.9250` across **15/20** valid jobs and context recall averaged `0.9561` across **19/20** valid jobs. The other jobs timed out.
-- \*\* **Ollama Prompt-only (`results_ollama_v2.json`):** Ran with identical prompts (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`, `num_ctx=4096`) plus decoding guards (`num_predict=512`, `repeat_penalty=1.15`).
-- †† **Ollama GBNF (`results_ollama_gbnf_7b.json`):** Passes `schema.model_json_schema()` directly to Ollama's native `format` parameter (llama.cpp GBNF grammar decoding). Improved route accuracy **+7.5 pp**, SQL+Hybrid **+15.0 pp**, and refusals **+20.0 pp**.
+- \* **Naive RAG v2 ([results_naive_rag_v2_final.json](evals/results_naive_rag_v2_final.json)):** `RAG-03` returned empty after 5 consecutive Gemini `503 UNAVAILABLE` high-demand errors. An isolated 1-call retry ([results_naive_rag_v2_rag03_retry_final.json](evals/results_naive_rag_v2_rag03_retry_final.json)) passed and cited `AAPL_FY25_Q3_Earnings_Release.pdf` p.1 (`5,022` in / `66` out), giving `15/15` across the main run + retry. Table reports the unmodified main run.
+- † **Naive RAG refusal** scored `1/5` under the keyword check (`TRAP-02`..`TRAP-05` all stated *"The provided documents do not contain..."*, equivalent semantic refusals).
+- ‡ **Measured reference model API cost per 1K queries** uses `$0.25/1M` input and `$1.50/1M` output tokens from actual `usage_metadata` (excluding RAGAS judge calls, tracked separately):
+  - **Naive RAG v2:** `150,258` input and `3,956` output tokens across `39` completed calls (**`$1.0875/1K`**; `$1.1213/1K` across all `40` queries including the `RAG-03` retry: `155,280 in / 4,022 out`). This replaces the earlier `$0.72` `tiktoken` estimate, which underestimated token length for Dense Top-5 table chunks (`~3,882 in / 101 out` per query vs. `2,518 / 58` estimated).
+  - **Agent v2:** `170,035` input and `15,314` output tokens across `93` Gemini calls (**`$1.6370/1K`**). RAGAS judge cost: `60` calls, `209,076 in / 13,548 out` (`$0.0726`).
+  - **Hybrid Router:** `129,498` input and `11,320` output tokens across `51` Gemini calls (**`$1.2339/1K`**). RAGAS judge cost: `60` calls, `176,248 in / 14,676 out` (`$0.0661`).
+- § **Agent v2 ([results_agent_v2_final.json](evals/results_agent_v2_final.json)):** Passed all `40/40` questions cleanly in a single run (`20/20` numeric answer, `20/20` SQL result, `15/15` RAG, `5/5` refusals, `0.00` avg SQL retries). Only route mismatch was `SQL-07` (`hybrid` instead of `sql_only`, passed both numeric checks). Wall p50/p95 were `19.62s / 131.43s` (`352.3s` total pacing wait; p95 reflects Gemini `503`/`504` backoff spikes).
+- ¶ **RAGAS** (serialized `max_workers=1`, `timeout=300s`, Gemini + CPU BGE embeddings) achieved **`20/20` valid jobs** on both metrics for both suites (zero timeouts): Agent v2 **`0.9938 / 0.9583`**, Hybrid Router **`0.9889 / 0.9083`**.
+- \*\* **Hybrid Router strict vs. answer-only ([results_hybrid_router_final.json](evals/results_hybrid_router_final.json)):** Scored `18/20 (90.0%)` numeric answer, `15/20 (75.0%)` SQL result, and `15/20 (75.0%)` strict both-pass. All `3` strict-only misses (`HYB-02`, `HYB-03`, `HYB-05`) got the right figure in prose while SQL missed or was skipped (`HYB-02`/`HYB-05` misrouted to `rag_only`; `HYB-03` filtered `segment_name = 'Microsoft Cloud'`). Additionally `SQL-14` was misrouted to `refuse`, and `SQL-09` routed `sql_only` but the 3B router rewrote `resolved_query` to Apple Q1 revenue instead of Microsoft Q3.
+- ‡‡ **Hybrid Router latency:** Net p50/p95 `10.37s / 123.66s`; wall p50/p95 `14.05s / 128.14s` (`52.8s` total pacing wait vs. `352.3s` for full Gemini). Local router JSON validity was `38/38 (100%)`.
+- †† **Ollama Prompt-only (`results_ollama_v2.json`, historical):** Pre-patch answer-only run with `OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`, `num_ctx=4096`, `num_predict=512`, `repeat_penalty=1.15`.
+- §§ **Ollama GBNF ([results_ollama_gbnf_7b_final.json](evals/results_ollama_gbnf_7b_final.json)):** Strict `answer_and_sql_result` run passing `schema.model_json_schema()` to Ollama's native `format` parameter (`7/20` numeric answer, `9/20` SQL result, `5/20` strict both-pass, `28/40` route, `5/15` RAG, `5/5` refusals).
 
 ---
 
@@ -195,28 +194,30 @@ All local experiments were executed sequentially on an **RTX 4060 Laptop GPU (8 
 
 Passing `schema.model_json_schema()` directly to Ollama's native `format` parameter (llama.cpp GBNF grammar) replaces brittle prompt-only JSON parsing:
 
-| Decoding Mode | Passed | Route Acc. | SQL+Hyb Acc. | Refusal Acc. | RAG Citations | Call JSON Valid | Prefill / Decode | Peak VRAM |
+| Decoding Mode | Passed | Route Acc. | SQL+Hyb (Ans / SQL / Both) | Refusal Acc. | RAG Citations | JSON Valid (Q / Call) | Prefill / Decode | Peak VRAM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prompt-only JSON (`results_ollama_v2.json`) | 16/40 | 22/40 (55.0%) | 6/20 (30.0%) | 4/5 (80%) | 6/15 (40.0%) | — | — | — |
-| **Native GBNF** (`results_ollama_gbnf_7b.json`) | **18/40** | **25/40 (62.5%)** | **9/20 (45.0%)** | **5/5 (100%)** | 4/15 (26.7%) | 60.7% (74/122) | 3,239 / 36.8 tok/s | 5,963 MB |
+| Prompt-only JSON (`results_ollama_v2.json`, hist.) | 16/40 | 22/40 (55.0%) | 6/20 / — / — | 4/5 (80%) | 6/15 (40.0%) | — | — | — |
+| **Native GBNF** (`results_ollama_gbnf_7b_final.json`, strict) | 15/40 | **28/40 (70.0%)** | **7/20** / **9/20** / 5/20 | **5/5 (100%)** | 5/15 (33.3%) | 20/38 / 64.2% (79/123) | 3,611 / 43.6 tok/s | 6,010 MB |
 
-**Key lesson:** GBNF guarantees *syntactically valid JSON tokens*, **not** completion within `num_predict=512` — all remaining invalid calls on `7B` were verbose `resolved_query` fields or multi-CTE SQL queries that hit `eval_count=512` and truncated mid-string.
+**Key lesson:** GBNF guarantees *syntactically valid JSON tokens*, **not** completion within `num_predict=512` — remaining invalid calls on `7B` were verbose `resolved_query` fields or multi-CTE SQL queries that hit `eval_count=512` and truncated mid-string. Route accuracy jumped **+15.0 pp** (`55.0% → 70.0%`) and refusals **+20.0 pp** (`80% → 100%`), while requiring *both* SQL result and final answer lowered total strict passes from `16/40` (historical answer-only) to `15/40`.
 
-### 2. 3-Point Quantization Ladder (`qwen2.5:3b-instruct`, GBNF)
+### 2. 3-Point Quantization Ladder (`qwen2.5:3b-instruct`, GBNF, strict)
 
-| Quant Tag | Peak VRAM | Prefill / Decode | JSON Valid (Q / Call) | Route Acc. | SQL+Hyb | RAG | Passed | Net p50 / p95 |
+From [results_quant_ladder_final.json](evals/results_quant_ladder_final.json) (strict `answer_and_sql_result` rubric):
+
+| Quant Tag | Peak VRAM | Prefill / Decode | JSON Valid (Q / Call) | Route Acc. | SQL+Hyb (Ans / SQL / Both, Retries) | RAG | Passed | Net p50 / p95 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **`Q2_K`** | **2,583 MB** | 5,094 / 37.7 tok/s | **38/38** / **100%** | 7/40 (17.5%) | 0/20 (3.00) | 0/15 | 5/40 | 24.7s / 43.5s |
-| **`Q4_K_M`** | 3,586 MB | **5,274** / **69.9 tok/s** | 24/38 / 74.6% | 33/40 (82.5%) | 4/20 (2.25) | 0/15\* | 9/40 | 14.2s / 42.1s |
-| **`Q8_0`** | 4,841 MB | 5,118 / 52.6 tok/s | 33/38 / 92.5% | **36/40 (90.0%)** | **7/20 (1.90)** | **4/15** | **16/40** | **13.0s / 39.6s** |
+| **`Q2_K`** | **2,893 MB** | 6,787 / 39.3 tok/s | **38/38** / **100%** (114/114) | 6/40 (15.0%) | 0/20 / 0/20 / 0/20 (2.85) | 0/15 | 4/40 | **12.21s** / 39.40s |
+| **`Q4_K_M`** | 3,543 MB | **6,805** / **78.3 tok/s** | 21/38 / 66.4% (81/122) | 35/40 (87.5%) | 3/20 / 1/20 / 1/20 (2.90) | 0/15\* | 6/40 | 16.82s / **36.61s** |
+| **`Q8_0`** | 5,405 MB | 5,565 / 54.4 tok/s | 31/38 / 87.4% (90/103) | **36/40 (90.0%)** | **6/20 / 3/20 / 3/20 (1.70)** | **3/15** | **11/40** | 12.76s / 43.96s |
 
-- **Quantization collapse (`Q2_K`):** GBNF kept syntax at `100%` (`38/38`), yet 2-bit weight compression collapsed routing (`17.5%`) and SQL (`0/20`) — demonstrating why syntax checks never substitute for task evals.
-- **\*Why `3B Q4_K_M` scored `0/15` on RAG:** Not truncation — **15/15** RAG answers emitted `"citations": []` because `SynthesizedAnswer.citations` uses `default_factory=list`, which GBNF legally permits even when inline text was grounded (`13/15` had `json_valid=true` and `is_grounded=true`).
-- **Surprise winner (`Q8_0`):** At `4.8 GB` VRAM, `qwen2.5:3b-instruct-q8_0` outperformed `7B` on routing (**`90.0%` vs `62.5%`**) and matched the old `7B` total score (`16/40`) at **half the p50 latency** (`13.0s` vs `26.5s`).
+- **Quantization collapse (`Q2_K`):** GBNF kept syntax at `100%` (`38/38`, `114/114`), yet 2-bit weight compression collapsed routing (`15.0%`) and SQL (`0/20`) — demonstrating why syntax checks never substitute for task evals.
+- **\*Why `3B Q4_K_M` scored `0/15` on RAG:** Not truncation — **15/15** RAG answers emitted `"citations": []` because `SynthesizedAnswer.citations` uses `default_factory=list`, which GBNF legally permits (`Q8_0` emitted empty citations on **10/15** RAG items too).
+- **Strong router (`Q8_0`):** At `5.4 GB` peak VRAM, `qwen2.5:3b-instruct-q8_0` outperformed `7B` on routing (**`90.0%` vs `70.0%`**) and ran faster at median (`12.76s` vs `15.09s`), motivating its use strictly as the local router.
 
 ### 3. KV-Cache Quantization Sweep (`qwen2.5:3b-instruct-q4_K_M`, `num_ctx=4096`)
 
-5-query micro-benchmark with `OLLAMA_FLASH_ATTENTION=1` ([results_kv_cache.json](evals/results_kv_cache.json)):
+5-query hardware micro-benchmark with `OLLAMA_FLASH_ATTENTION=1` ([results_kv_cache.json](evals/results_kv_cache.json), cache-independent so retained from 2026-12-24):
 
 | `OLLAMA_KV_CACHE_TYPE` | Peak VRAM | Avg Prefill | Avg Decode | Takeaway |
 | --- | --- | --- | --- | --- |
@@ -226,14 +227,12 @@ Passing `schema.model_json_schema()` directly to Ollama's native `format` parame
 
 ### 4. Cost-Aware Hybrid Model Router (`3B Q8_0` + `Gemini 3.1 Flash-Lite`)
 
-The full-Gemini reference for this historical comparison is the [archived pre-patch Agent v2 run](evals/results_agent_v2_pre_patch.json).
+Routing the **high-frequency, narrow-schema `query_router` call** to local `qwen2.5:3b-instruct-q8_0` (`$0`, `38/38 = 100%` valid JSON) while delegating `sql_only`, `rag_only`, and `hybrid` synthesis to `gemini-3.1-flash-lite` yields a clear cost/latency/accuracy trade-off ([results_hybrid_router_final.json](evals/results_hybrid_router_final.json) vs. [results_agent_v2_final.json](evals/results_agent_v2_final.json)):
 
-Routing the **high-frequency, narrow-schema `query_router` call** to local `qwen2.5:3b-instruct-q8_0` (`$0`, `38/38 = 100%` valid JSON) while delegating `sql_only`, `rag_only`, and `hybrid` synthesis to `gemini-3.1-flash-lite` delivers a clean cost/accuracy Pareto point ([results_hybrid_router.json](evals/results_hybrid_router.json)):
-
-- **API Cost / 1K Queries:** `$1.62` → **`$1.21`** (**`-25.5%` reduction**; `167,318 → 128,295` input tok, `15,286 → 10,804` output tok)
+- **API Cost / 1K Queries:** `$1.6370` → **`$1.2339`** (**`-24.6%` reduction**; `170,035 → 129,498` input tok, `15,314 → 11,320` output tok; RAGAS judge separate at `$0.0726` vs `$0.0661`)
 - **Gemini API Calls:** `93` → **`51`** (**`-45.2%` fewer remote calls**)
-- **RPM Pacing Wait:** `123.1s` → **`9.0s`** (**`-92.7%`** less throttling wait) | **Wall p50:** `15.6s` → **`11.5s`** (**`-26.3%`** faster)
-- **Accuracy Delta:** `37/40` vs. `39/40` (`-2` queries from `3` routing misses vs. full Gemini), while preserving **`15/15 (100%)` RAG citations**, **`5/5 (100%)` refusals**, and **`0.00` avg SQL retries**.
+- **RPM Pacing Wait:** `352.3s` → **`52.8s`** (**`-85.0%`** less throttling wait) | **Wall p50:** `19.62s` → **`14.05s`** (**`-28.4%`** faster)
+- **Accuracy Delta (strict):** `35/40` vs. **`40/40`** (`-5` strict passes: `3` hybrid prose-only passes `HYB-02`/`HYB-03`/`HYB-05`, `1` `refuse` misroute `SQL-14`, and `1` `resolved_query` rewrite error `SQL-09`), while preserving **`15/15 (100%)` RAG citations**, **`5/5 (100%)` refusals**, **`0.9889 / 0.9083` RAGAS (`20/20`)**, and **`0.00` avg SQL retries**.
 
 ---
 

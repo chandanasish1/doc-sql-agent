@@ -26,26 +26,26 @@ The **KV cache** stores past attention keys and values. When a new token queries
 
 Prompt-only generation asks the model to return JSON and then parses what it says. A model can emit a preface, omit a closing brace, select an illegal route label, or ramble. **GBNF** is a grammar format used by the llama.cpp backend to express valid token sequences. This project sends a Pydantic JSON schema through Ollama's `format` parameter. The generation path constrains the next tokens to an allowed structure, then Python validates the returned object. Shape can improve while answer quality remains weak. Optional fields with defaults can still be omitted or left empty.
 
-| Saved Ollama 7B mode | Total passed | Route | SQL/hybrid answer numbers | RAG page score | Net p50 |
+| Ollama 7B mode | Total passed | Route | SQL/hybrid (Ans / SQL / Both) | RAG page score | Net p50 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Prompt-only | 16/40 | 22/40 | 6/20 | 6/15 | 26.5 s |
-| GBNF schema | 18/40 | 25/40 | 9/20 | 4/15 | 31.4 s |
+| Prompt-only (historical, answer-only) | 16/40 | 22/40 | 6/20 / — / — | 6/15 | 26.5 s |
+| GBNF schema (final, strict) | 15/40 | 28/40 | 7/20 / 9/20 / 5/20 | 5/15 | 15.09 s |
 
-This improved some metrics and reduced others. In the GBNF run 74 of 122 model calls passed the initial JSON validation. Only 14 of 38 model-handled queries had every tracked call valid. Per-call validity and per-query all-call validity use different denominators. The project documents cases that reached the output cap. Increasing an output cap might reduce truncation while raising latency. A shorter schema and concise SQL prompt can reduce length demand. The appropriate change depends on which node is getting cut off and how often.
+This improved routing (`+15 pp`), refusals (`80% → 100%`), and median speed while stricter grading (`answer_and_sql_result`) lowered total passes. In the final GBNF run, `79` of `123` model calls (`64.2%`) passed initial JSON validation, while `20` of `38` model-handled queries had every tracked call valid. Per-call validity and per-query all-call validity use different denominators. The project documents cases that reached the 512-token output cap. Increasing an output cap might reduce truncation while raising latency. A shorter schema and concise SQL prompt can reduce length demand. The appropriate change depends on which node is getting cut off and how often.
 
-[Prompt-only results](../../evals/results_ollama_v2.json) · [GBNF results](../../evals/results_ollama_gbnf_7b.json) · [Structured model calls](../../src/agent/llm.py)
+[Prompt-only results (hist.)](../../evals/results_ollama_v2.json) · [GBNF results (final)](../../evals/results_ollama_gbnf_7b_final.json) · [Structured model calls](../../src/agent/llm.py)
 
 ## Experiment 2. Quantized Qwen 3B weights
 
-The ladder held the model family, context, decoding configuration and benchmark set fixed and varied the quantized weights. These are the saved results for that machine and configuration:
+The ladder held the model family, context, decoding configuration and benchmark set fixed and varied the quantized weights. These are the final clean rerun results (`evals/results_quant_ladder_final.json`, strict `answer_and_sql_result` rubric):
 
-| Weight variant | Peak sampled GPU memory | Decode speed | Route | SQL/hybrid answer numbers | Passed |
+| Weight variant | Peak sampled GPU memory | Decode speed | Route | SQL/hybrid (Ans / SQL / Both) | Passed |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `Q2_K` | 2,583 MiB | 37.7 tok/s | 7/40 | 0/20 | 5/40 |
-| `Q4_K_M` | 3,586 MiB | 69.9 tok/s | 33/40 | 4/20 | 9/40 |
-| `Q8_0` | 4,841 MiB | 52.6 tok/s | 36/40 | 7/20 | 16/40 |
+| `Q2_K` | 2,893 MiB | 39.3 tok/s | 6/40 | 0/20 / 0/20 / 0/20 | 4/40 |
+| `Q4_K_M` | 3,543 MiB | 78.3 tok/s | 35/40 | 3/20 / 1/20 / 1/20 | 6/40 |
+| `Q8_0` | 5,405 MiB | 54.4 tok/s | 36/40 | 6/20 / 3/20 / 3/20 | 11/40 |
 
-The smallest weight variant had the lowest memory use and the poorest task score. `Q2_K` still had 38/38 model-handled queries with schema-valid calls. That makes a sharp lesson: **valid structure and correct behavior are different measurements**. In the `Q4_K_M` run, all 15 RAG answers had empty citation arrays, which the current schema allows. That hurts the RAG page score independently of whether the text sounds appropriate. The `Q8_0` run routed well enough to motivate using it just for routing, even though all-local synthesis and SQL still underperformed in the benchmark. [Quantization ladder](../../evals/results_quant_ladder.json) · [Experiment runner](../../evals/run_quant_ladder.py)
+The smallest weight variant had the lowest memory use and the poorest task score. `Q2_K` still had `38/38` model-handled queries (`114/114` calls) with schema-valid calls. That makes a sharp lesson: **valid structure and correct behavior are different measurements**. In the `Q4_K_M` run, all 15 RAG answers had empty citation arrays (`10/15` on `Q8_0`), which the current schema allows. That hurts the RAG page score independently of whether the text sounds appropriate. The `Q8_0` run routed well enough (`90.0%`) to motivate using it just for routing, even though all-local synthesis and SQL still underperformed in the benchmark. [Final quantization ladder](../../evals/results_quant_ladder_final.json) · [Experiment runner](../../evals/run_quant_ladder.py)
 
 ## Experiment 3. KV-cache precision
 
@@ -63,12 +63,12 @@ The largest measured saving from these cache choices was around 77 MiB in this s
 
 A router returns one of four labels, a few metadata fields, and a rewritten question. SQL generation and synthesis require more detailed understanding. The `hybrid_router` provider setup uses local Ollama for routing and, when enabled, the optional model input classifier. It uses Gemini for the SQL generation and synthesis stages. The evaluation had 38 local routing calls. The historical comparison records 51 Gemini calls in the split configuration against 93 in the all-Gemini run. The saved `escalated_queries_count` increments for any recorded Gemini call on a query, so it includes ordinary hosted work in this configuration. It does not isolate cases that escalated after a failed grounding attempt.
 
-| Saved configuration | Passed | Net p50 | Wall p50 | Reference model API cost per 1,000 |
+| Final configuration (strict) | Passed | Net p50 | Wall p50 | Measured model API cost per 1,000 |
 | --- | ---: | ---: | ---: | ---: |
-| All Gemini | 39/40 | 9.4 s | 15.6 s | $1.62 |
-| Local router plus Gemini | 37/40 | 11.3 s | 11.5 s | $1.21 |
+| All Gemini | 40/40 | 8.15 s | 19.62 s | $1.6370 |
+| Local router plus Gemini | 35/40 | 10.37 s | 14.05 s | $1.2339 |
 
-The split cost estimate is about 25% lower. The net median increased while the wall median fell because there was less measured cloud pacing. This is a useful engineering result because the definition of “faster” depends on whether you care about raw processing or elapsed time experienced by a user. The quality difference and the wall p95 also belong in that decision. Local hardware inference has no per-call provider charge in these benchmarks and still uses machine resources. [Hybrid-router results](../../evals/results_hybrid_router.json) · [Provider selection](../../src/agent/graph.py)
+The split cost estimate is **`24.6%` lower** (`51` vs `93` Gemini calls, `-45.2%`). The net median increased while the wall median fell (`-28.4%`) because total client pacing dropped from `352.3 s` to `52.8 s` (`-85.0%`). Under strict `answer_and_sql_result` grading, the local router missed `5` queries (`HYB-02`/`HYB-03`/`HYB-05` prose right without SQL rows, `SQL-14` misrouted to `refuse`, and `SQL-09` where the 3B router rewrote `resolved_query` to Apple Q1 instead of Microsoft Q3). Local hardware inference has no per-call provider charge in these benchmarks and still uses machine resources. [Final hybrid-router results](../../evals/results_hybrid_router_final.json) · [Provider selection](../../src/agent/graph.py)
 
 ## Practice
 

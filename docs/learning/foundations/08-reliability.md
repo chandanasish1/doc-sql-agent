@@ -21,7 +21,7 @@ For a deterministic function you can often assert exact output. For an AI task t
 
 ## An evaluation measures a defined population and criterion
 
-An **evaluation set** is a list of tasks with expected labels, answers or supporting evidence. Its purpose is to approximate the cases you care about. Choose a broad enough set to spot common failures. Your project's set has 40 questions across SQL, RAG, hybrid and trap types. A score of 39/40 tells you the observed pass count under that rubric. It has much less to say about reports or users outside the tested examples. The company mix, question mix, and scoring rules affect what the result represents. A **held-out** set contains examples you did not use to guide improvements. It helps discover whether the system improved generally or was adapted to familiar questions.
+An **evaluation set** is a list of tasks with expected labels, answers or supporting evidence. Its purpose is to approximate the cases you care about. Choose a broad enough set to spot common failures. Your project's set has 40 questions across SQL, RAG, hybrid and trap types. A score of `40/40` on the final clean run (`39/40` on the pre-patch run) tells you the observed pass count under that rubric. It has much less to say about reports or users outside the tested examples. The company mix, question mix, and scoring rules affect what the result represents. A **held-out** set contains examples you did not use to guide improvements. It helps discover whether the system improved generally or was adapted to familiar questions.
 
 ### Make the measurements precise
 

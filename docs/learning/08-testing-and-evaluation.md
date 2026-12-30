@@ -32,13 +32,13 @@ Three cases explain why the score needs interpretation:
 
 - **`HYB-01` is a false pass for tool evidence.** The SQL selected iPhone revenue (`69138`). The answer copied total revenue (`124.3B`) from prose, so the numeric rubric passed. The answer amount was right, and the SQL citation represented the wrong metric.
 - **`SQL-11` exposes a completeness rubric choice.** The saved question asked which company had a higher operating cash flow margin and by how many points. The answer reported Microsoft and the correct 21.5435-point gap. The scorer also required both individual margins and recorded a miss. The current question explicitly asks for both individual margins.
-- **`SQL-14` and `SQL-15` exposed verification false blocks.** The project notes show that tokens in `S&P 500` and the date looked like numeric claims. After the stripping rule changed, the two cases were rechecked and incorporated into the headline result. The 39/40 artifact includes this partial rerun. It is not a fresh full benchmark after that change.
+- **`SQL-14` and `SQL-15` exposed verification false blocks.** The project notes show that tokens in `S&P 500` and the date looked like numeric claims. After the stripping rule changed, the clean 2026-12-30 final rerun passed both queries end-to-end with zero retries (`40/40` in `results_agent_v2_final.json`).
 
-The historical Gemini agent scored 39/40 and the dense baseline 32/40. The historical baseline refused semantically in five traps according to the project notes, but only one matched its keywords. Their identical historical `15/15` page figures measure different stages. The current Gemini run uses stricter scoring and has a separate report. Use the artifacts to discuss the exact questions where a change mattered. [Benchmark methodology](../../README.md) · [Archived agent results](../../evals/results_agent_v2_pre_patch.json) · [Current agent results](../../evals/results_agent_v2.json) · [Historical baseline](../../evals/results_naive_rag_v2.json)
+In the final clean rerun (`evals/*_final.json`, 2026-12-30), the Gemini agent scored **`40/40`** under strict `answer_and_sql_result` grading, the hybrid local-router agent scored **`35/40`** (`18/20` answer, `15/20` SQL result), and the dense baseline scored **`31/40`** (`RAG-03` hit 5 consecutive Gemini `503` spikes; an isolated retry passed, giving `15/15` combined). The baseline refused semantically on all `TRAP-02..05` items while matching only `1/5` keywords. Their identical `15/15` page figures (including the `RAG-03` retry) still measure different stages. Historical pre-patch artifacts remain untouched for comparison. [Benchmark methodology](../../README.md) · [Archived agent results](../../evals/results_agent_v2_pre_patch.json) · [Final agent results](../../evals/results_agent_v2_final.json) · [Final baseline](../../evals/results_naive_rag_v2_final.json)
 
 ## RAGAS and a better evaluation design
 
-**RAGAS** is a framework for automatically evaluating parts of a retrieval-and-generation system. The repository constructs a dataset of questions, answers, retrieved passages and reference answers, then runs faithfulness and context recall assessments. **Faithfulness** asks whether claims in the generated answer have support in the supplied contexts. **Context recall** asks whether the retrieved context contains the information needed to support the reference answer. In the saved run the two figures were 0.9922 across 16 valid scoring jobs and 0.9561 across 19 valid jobs, from 20 candidate RAG and hybrid items. The report needs those denominators because missing jobs could differ systematically from successful ones. For hybrid items the RAGAS contexts in the runner are retrieved passages. SQL results are a separate source of evidence in the graph.
+**RAGAS** is a framework for automatically evaluating parts of a retrieval-and-generation system. The repository constructs a dataset of questions, answers, retrieved passages and reference answers, then runs faithfulness and context recall assessments. **Faithfulness** asks whether claims in the generated answer have support in the supplied contexts. **Context recall** asks whether the retrieved context contains the information needed to support the reference answer. With serialized execution (`max_workers=1`, `timeout=300s`), the final Gemini agent scored **`0.9938`** faithfulness and **`0.9583`** context recall across **`20/20`** valid jobs each (the final hybrid-router run scored **`0.9889`** and **`0.9083`**, also **`20/20`**). Earlier parallel runs timed out on some jobs — always report job denominators. For hybrid items the RAGAS contexts in the runner are retrieved passages. SQL results are a separate source of evidence in the graph.
 
 Model-based grading can be useful for qualitative claims and still depends on prompt interpretation, estimator reliability, and what evidence was supplied to the judge. To measure the Apple example well, define several explicit targets:
 
@@ -57,22 +57,22 @@ The model code also collects token counts, rate-limit waits, parsed outputs, and
 
 ## Percentiles, pacing and cost
 
-**Wall time** is elapsed time experienced from the start to the end of the measured run. **Net time** in this project's benchmark subtracts recorded client-side rate-limit wait and accounts for configured pacing as defined by the harness. If eight seconds of a 20-second request were spent waiting to acquire permission for a cloud call, the illustrative net time is 12 seconds. The user still waited 20 seconds. **p50** is the median. **p95** estimates the duration within which 95% of measured requests finish. Forty items give a rough view of slow queries. The value can shift with a few difficult items. The agent's saved net p50/p95 were about 9.4/53.6 seconds, and its wall p50/p95 about 15.6/57.2 seconds. The baseline's net p50/p95 were about 1.8/22.1 seconds.
+**Wall time** is elapsed time experienced from the start to the end of the measured run. **Net time** in this project's benchmark subtracts recorded client-side rate-limit wait and accounts for configured pacing as defined by the harness. If eight seconds of a 20-second request were spent waiting to acquire permission for a cloud call, the illustrative net time is 12 seconds. The user still waited 20 seconds. **p50** is the median. **p95** estimates the duration within which 95% of measured requests finish. Forty items give a rough view of slow queries. The value can shift with a few difficult items. In the final clean rerun, the Gemini agent's net p50/p95 were `8.15s / 119.09s` (wall `19.62s / 131.43s`; p95 inflated by Gemini `503`/`504` backoff spikes). The baseline's net p50/p95 were `2.18s / 61.03s`.
 
 A **rate limit** controls call frequency. Here the runtime can use a token bucket with a configured refill rate based on requests per minute and a small burst capacity. Each provider request needs a permit. Available permits refill over time. The word *token* in token bucket refers to a request permit. Input or generated model tokens are the text pieces billed or counted by the provider. Waiting for a permit adds elapsed time even though the model is idle for that call. Ingestion has its own pacing and retries.
 
-For the saved Gemini agent, the project records 167,318 input tokens and 15,286 output tokens over 40 queries. Using that run's reference prices of $0.25 per million input and $1.50 per million output tokens:
+For the final Gemini agent run, the harness recorded `170,035` input tokens and `15,314` output tokens across `93` calls over 40 queries. Using the reference prices of `$0.25` per million input and `$1.50` per million output tokens:
 
 ```text
 Cost of benchmark workload at the reference prices
-  167318 × 0.25 / 1000000 + 15286 × 1.50 / 1000000
-  = $0.0647585 for 40 queries
+  170035 × 0.25 / 1000000 + 15314 × 1.50 / 1000000
+  = $0.06547975 for 40 queries
 
 Cost scaled to 1,000 queries
-  $0.0647585 × 1000 / 40 ≈ $1.62
+  $0.06547975 × 1000 / 40 ≈ $1.6370
 ```
 
-The baseline's `$0.72` estimate uses estimated text tokens, while the full-agent estimate uses recorded token totals. These calculations are reference model API spend. They omit database, GPU, infrastructure, and engineering costs. Measure actual payment and throughput separately if you operate the system at scale.
+Measuring exact `usage_metadata` tokens in the final baseline run gave **`$1.0875/1K`** across `39` completed calls (`$1.1213/1K` including the `RAG-03` retry: `155,280 in / 4,022 out`), significantly higher than the earlier `$0.72` `tiktoken` average-chunk estimate. These calculations are reference model API spend (excluding RAGAS judge calls, tracked separately at `$0.0726` / `$0.0661`). They omit database, GPU, infrastructure, and engineering costs. Measure actual payment and throughput separately if you operate the system at scale.
 
 ## Practice
 
