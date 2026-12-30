@@ -1,0 +1,43 @@
+# --- Core Python & Validation ---
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+httpx>=0.27.2
+tenacity>=9.0.0
+
+# --- LLM & VLM Layer ---
+google-genai>=1.0.0
+langchain-core>=0.3.20
+langchain-google-genai>=2.0.7
+langchain-ollama>=0.2.2
+
+# --- Orchestration & Memory (PostgreSQL Checkpointing) ---
+langgraph>=0.2.60
+langgraph-checkpoint-postgres>=2.0.10
+psycopg[binary,pool]>=3.2.3
+
+# --- Retrieval & Storage ---
+sqlalchemy>=2.0.36
+qdrant-client>=1.12.1
+rank-bm25>=0.2.2
+sentence-transformers>=3.3.1
+numpy>=1.26.4,<2.3.0
+sqlparse>=0.5.3
+
+# --- PDF & Vision Parsing ---
+pymupdf>=1.25.1
+Pillow>=11.0.0
+
+# --- Serving & Streaming ---
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+sse-starlette>=2.2.1
+
+# --- Observability & Evaluations ---
+langfuse>=2.57.0
+ragas>=0.2.10
+datasets>=3.2.0
+
+# --- Testing ---
+pytest>=8.3.4
+pytest-asyncio>=0.25.0

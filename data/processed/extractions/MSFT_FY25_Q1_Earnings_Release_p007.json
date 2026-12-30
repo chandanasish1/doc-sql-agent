@@ -1,0 +1,389 @@
+{
+  "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf",
+  "page_num": 7,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Product Revenue",
+      "value": 15272.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Product Revenue",
+      "value": 15535.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Service and Other Revenue",
+      "value": 50313.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Service and Other Revenue",
+      "value": 40982.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Revenue",
+      "value": 65585.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Total Revenue",
+      "value": 56517.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Product Cost of Revenue",
+      "value": 3294.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Product Cost of Revenue",
+      "value": 3531.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Service and Other Cost of Revenue",
+      "value": 16805.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Service and Other Cost of Revenue",
+      "value": 12771.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Cost of Revenue",
+      "value": 20099.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Cost of Revenue",
+      "value": 16302.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Gross Profit",
+      "value": 45486.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Gross Profit",
+      "value": 40215.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "R&D Expense",
+      "value": 7544.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "R&D Expense",
+      "value": 6659.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Sales & Marketing Expense",
+      "value": 5717.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Sales & Marketing Expense",
+      "value": 5187.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "G&A Expense",
+      "value": 1673.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "G&A Expense",
+      "value": 1474.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Operating Income",
+      "value": 30552.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Operating Income",
+      "value": 26895.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other Income (Expense), net",
+      "value": -283.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Other Income (Expense), net",
+      "value": 389.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Income Before Income Taxes",
+      "value": 30269.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Income Before Income Taxes",
+      "value": 27284.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Provision for Income Taxes",
+      "value": 5602.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Provision for Income Taxes",
+      "value": 4993.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Net Income",
+      "value": 24667.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Net Income",
+      "value": 22291.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Diluted EPS",
+      "value": 3.3,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Diluted EPS",
+      "value": 2.99,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Basic EPS",
+      "value": 3.32,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Basic EPS",
+      "value": 3.0,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Weighted Average Shares Outstanding - Basic",
+      "value": 7433.0,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Weighted Average Shares Outstanding - Basic",
+      "value": 7429.0,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Weighted Average Shares Outstanding - Diluted",
+      "value": 7470.0,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q1",
+      "metric_name": "Weighted Average Shares Outstanding - Diluted",
+      "value": 7462.0,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

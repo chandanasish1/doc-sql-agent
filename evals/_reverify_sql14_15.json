@@ -1,0 +1,60 @@
+[
+  {
+    "id": "SQL-14",
+    "type": "sql",
+    "query": "According to Apple's FY2025 Form 10-K 5-Year Cumulative Total Return chart, what was the cumulative total return value (in USD) for the S&P 500 Index on 9/27/25?",
+    "route": "sql_only",
+    "expected_route": "sql_only",
+    "passed": false,
+    "missing_numbers": [
+      218.0
+    ],
+    "sql_used": "SELECT y_value, page_num, source_doc FROM chart_datapoints WHERE company = 'Apple' AND fiscal_year = 2025 AND quarter = 'FY' AND chart_title = 'COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN \u2014 S&P 500 Index' AND x_label = '9/27/25'\nLIMIT 200",
+    "sql_retries": 0,
+    "is_grounded": true,
+    "wall_latency_ms": 65102.33,
+    "rate_limit_wait_ms": 11022.91,
+    "net_latency_ms": 54079.42,
+    "sleep_delay_ms": 0.0,
+    "answer_preview": "",
+    "citations": [
+      {
+        "doc": "AAPL_FY25_10K_Performance_Chart.pdf",
+        "page": 1,
+        "source_type": "sql",
+        "excerpt": "218"
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "SQL-15",
+    "type": "sql",
+    "query": "From Apple's FY2025 Form 10-K 5-Year Cumulative Total Return chart, on 9/27/25 what were the values (in USD) for the Dow Jones U.S. Technology Total Stock Market Index and Apple Inc., and by how much (in USD) did the Dow Jones Tech Index outperform Apple?",
+    "route": "sql_only",
+    "expected_route": "sql_only",
+    "passed": false,
+    "missing_numbers": [
+      291.0,
+      233.0,
+      58.0
+    ],
+    "sql_used": "WITH data AS (SELECT chart_title, y_value, page_num, source_doc FROM chart_datapoints WHERE company = 'Apple' AND fiscal_year = 2025 AND x_label = '9/27/25'), apple_val AS (SELECT y_value FROM data WHERE chart_title = 'COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN \u2014 Apple Inc.'), dow_val AS (SELECT y_value FROM data WHERE chart_title = 'COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN \u2014 Dow Jones U.S. Technology Total Stock Market Index') SELECT (SELECT y_value FROM apple_val) AS apple_value, (SELECT y_value FROM dow_val) AS dow_value, (SELECT y_value FROM dow_val) - (SELECT y_value FROM apple_val) AS difference, (SELECT page_num FROM data LIMIT 1) AS page_num, (SELECT source_doc FROM data LIMIT 1) AS source_doc",
+    "sql_retries": 0,
+    "is_grounded": true,
+    "wall_latency_ms": 17644.51,
+    "rate_limit_wait_ms": 8417.07,
+    "net_latency_ms": 9227.44,
+    "sleep_delay_ms": 0.0,
+    "answer_preview": "",
+    "citations": [
+      {
+        "doc": "AAPL_FY25_10K_Performance_Chart.pdf",
+        "page": 1,
+        "source_type": "sql",
+        "excerpt": "apple_value: 233, dow_value: 291, difference: 58"
+      }
+    ],
+    "error": null
+  }
+]

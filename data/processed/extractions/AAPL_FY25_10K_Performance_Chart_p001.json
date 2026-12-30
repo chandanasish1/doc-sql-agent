@@ -1,0 +1,207 @@
+{
+  "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf",
+  "page_num": 1,
+  "financial_metrics": [],
+  "segment_revenue": [],
+  "chart_datapoints": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2020,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/25/20",
+      "y_value": 100.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2021,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/25/21",
+      "y_value": 135.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2022,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/24/22",
+      "y_value": 138.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2023,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/30/23",
+      "y_value": 155.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/28/24",
+      "y_value": 208.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Apple Inc.",
+      "x_label": "9/27/25",
+      "y_value": 233.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2020,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/25/20",
+      "y_value": 100.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2021,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/25/21",
+      "y_value": 134.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2022,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/24/22",
+      "y_value": 118.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2023,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/30/23",
+      "y_value": 140.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/28/24",
+      "y_value": 184.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — S&P 500 Index",
+      "x_label": "9/27/25",
+      "y_value": 218.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2020,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/25/20",
+      "y_value": 100.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2021,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/25/21",
+      "y_value": 148.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2022,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/24/22",
+      "y_value": 110.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2023,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/30/23",
+      "y_value": 148.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/28/24",
+      "y_value": 224.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "chart_title": "COMPARISON OF 5-YEAR CUMULATIVE TOTAL RETURN — Dow Jones U.S. Technology Total Stock Market Index",
+      "x_label": "9/27/25",
+      "y_value": 291.0,
+      "unit": "USD",
+      "page_num": 1,
+      "source_doc": "AAPL_FY25_10K_Performance_Chart.pdf"
+    }
+  ],
+  "errors": []
+}

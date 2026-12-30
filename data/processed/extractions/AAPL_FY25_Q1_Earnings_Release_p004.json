@@ -1,0 +1,549 @@
+{
+  "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf",
+  "page_num": 4,
+  "financial_metrics": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Cash and Cash Equivalents",
+      "value": 30299.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Cash and Cash Equivalents",
+      "value": 29943.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Marketable securities",
+      "value": 23476.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Marketable securities",
+      "value": 35228.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accounts receivable, net",
+      "value": 29639.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accounts receivable, net",
+      "value": 33410.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Vendor non-trade receivables",
+      "value": 29667.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Vendor non-trade receivables",
+      "value": 32833.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Inventories",
+      "value": 6911.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Inventories",
+      "value": 7286.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other current assets",
+      "value": 13248.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other current assets",
+      "value": 14287.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total current assets",
+      "value": 133240.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total current assets",
+      "value": 152987.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Marketable securities (Non-current)",
+      "value": 87593.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Marketable securities (Non-current)",
+      "value": 91479.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Property, plant and equipment, net",
+      "value": 46069.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Property, plant and equipment, net",
+      "value": 45680.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other non-current assets",
+      "value": 77183.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other non-current assets",
+      "value": 74834.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total non-current assets",
+      "value": 210845.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total non-current assets",
+      "value": 211993.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Assets",
+      "value": 344085.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Assets",
+      "value": 364980.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accounts payable",
+      "value": 61910.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accounts payable",
+      "value": 68960.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other current liabilities",
+      "value": 61151.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other current liabilities",
+      "value": 78304.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Deferred revenue",
+      "value": 8461.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Deferred revenue",
+      "value": 8249.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Commercial paper",
+      "value": 1995.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Commercial paper",
+      "value": 9967.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Term debt (Current)",
+      "value": 10848.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Term debt (Current)",
+      "value": 10912.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total current liabilities",
+      "value": 144365.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total current liabilities",
+      "value": 176392.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Term debt (Non-current)",
+      "value": 83956.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Term debt (Non-current)",
+      "value": 85750.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other non-current liabilities",
+      "value": 49006.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other non-current liabilities",
+      "value": 45888.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total non-current liabilities",
+      "value": 132962.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total non-current liabilities",
+      "value": 131638.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Liabilities",
+      "value": 277327.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Liabilities",
+      "value": 308030.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Common stock and additional paid-in capital",
+      "value": 84768.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Common stock and additional paid-in capital",
+      "value": 83276.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accumulated deficit",
+      "value": -11221.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accumulated deficit",
+      "value": -19154.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accumulated other comprehensive loss",
+      "value": -6789.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accumulated other comprehensive loss",
+      "value": -7172.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total shareholders’ equity",
+      "value": 66758.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total shareholders’ equity",
+      "value": 56950.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total liabilities and shareholders’ equity",
+      "value": 344085.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total liabilities and shareholders’ equity",
+      "value": 364980.0,
+      "unit": "USD Millions",
+      "page_num": 4,
+      "source_doc": "AAPL_FY25_Q1_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

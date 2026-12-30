@@ -1,0 +1,29 @@
+{
+  "source_doc": "AAPL_FY25_Q2_Earnings_Release.pdf",
+  "page_num": 5,
+  "financial_metrics": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "metric_name": "Operating Cash Flow (6M YTD)",
+      "value": 53887.0,
+      "unit": "USD Millions",
+      "page_num": 5,
+      "source_doc": "AAPL_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q2",
+      "metric_name": "Operating Cash Flow (6M YTD)",
+      "value": 62585.0,
+      "unit": "USD Millions",
+      "page_num": 5,
+      "source_doc": "AAPL_FY25_Q2_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

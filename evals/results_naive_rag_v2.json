@@ -1,0 +1,442 @@
+{
+  "system": "naive_dense_rag",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "total_queries": 40,
+  "total_passed": 32,
+  "sql_exec_accuracy": 0.8,
+  "sql_hits": "16/20",
+  "rag_citation_accuracy": 1.0,
+  "rag_citation_hits": "15/15",
+  "refusal_accuracy": 0.2,
+  "refusal_hits": "1/5",
+  "net_p50_latency_ms": 1826.8,
+  "net_p95_latency_ms": 22051.6,
+  "wall_p50_latency_ms": 5000.4,
+  "wall_p95_latency_ms": 25107.0,
+  "total_rate_limit_wait_ms": 93616.8,
+  "est_cost_per_1k_queries_usd": 0.72,
+  "results": [
+    {
+      "id": "SQL-01",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 11524.19,
+      "rate_limit_wait_ms": 5015.27,
+      "net_latency_ms": 6508.92,
+      "answer": "Apple's total net sales for the first quarter of fiscal year 2025 were $124,300 million (AAPL_FY25_Q1_Earnings_Release.pdf p.3)."
+    },
+    {
+      "id": "SQL-02",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5562.88,
+      "rate_limit_wait_ms": 1403.33,
+      "net_latency_ms": 4159.55,
+      "answer": "Based on the provided documents, Apple's Services revenue for each quarter of fiscal year 2025 is as follows:\n\n*   **Q1:** $26,340 million (AAPL_FY25_Q1_Earnings_Release.pdf p.3)\n*   **Q2:** $26,645 million (AAPL_FY25_Q2_Earnings_Release.pdf p.3)\n*   **Q3:** $27,423 million (Calculated by subtractin"
+    },
+    {
+      "id": "SQL-03",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1904.68,
+      "rate_limit_wait_ms": 1001.7,
+      "net_latency_ms": 902.98,
+      "answer": "Based on the provided documents, Apple's total revenue was $124.3 billion in Q1 FY2025 (AAPL_FY25_Q1_Earnings_Release.pdf, p. 1) and $95.359 billion in Q2 FY2025 (AAPL_FY25_Q2_Earnings_Release.pdf, p. 3).\n\nThe quarter-over-quarter percentage change is approximately -23.28%."
+    },
+    {
+      "id": "SQL-04",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5685.67,
+      "rate_limit_wait_ms": 4208.75,
+      "net_latency_ms": 1476.92,
+      "answer": "Apple's total net sales for the twelve months ended September 27, 2025, were $416,161 million (AAPL_FY25_Q4_Earnings_Release.pdf, p. 3)."
+    },
+    {
+      "id": "SQL-05",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5305.51,
+      "rate_limit_wait_ms": 3609.0,
+      "net_latency_ms": 1696.51,
+      "answer": "Apple's Services segment generated $28,750 million in revenue in Q4 FY2025 (AAPL_FY25_Q4_Earnings_Release.pdf p.3)."
+    },
+    {
+      "id": "SQL-06",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 6144.69,
+      "rate_limit_wait_ms": 3407.78,
+      "net_latency_ms": 2736.91,
+      "answer": "Based on the Condensed Consolidated Statements of Operations for the three months ended September 27, 2025, Apple's total net sales were $102,466 million and Services revenue was $28,750 million (AAPL_FY25_Q4_Earnings_Release.pdf, p. 3).\n\nServices accounted for approximately 28.06% of total revenue "
+    },
+    {
+      "id": "SQL-07",
+      "type": "sql",
+      "passed": false,
+      "missing_numbers": [
+        94036.0,
+        30264.0
+      ],
+      "wall_latency_ms": 4550.0,
+      "rate_limit_wait_ms": 2404.78,
+      "net_latency_ms": 2145.22,
+      "answer": "Based on the provided documents, the lowest total revenue for Apple across FY2025 was in **Q2**, with **$95,359 million** (AAPL_FY25_Q2_Earnings_Release.pdf p.3).\n\nThis figure trailed the Q1 FY2025 revenue of $124,300 million (AAPL_FY25_Q1_Earnings_Release.pdf p.3) by **$28,941 million**."
+    },
+    {
+      "id": "SQL-08",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5255.64,
+      "rate_limit_wait_ms": 3006.69,
+      "net_latency_ms": 2248.95,
+      "answer": "Apple's full-year FY2025 operating cash flow was $111,482 million (AAPL_FY25_Q4_Earnings_Release.pdf, p.6)."
+    },
+    {
+      "id": "SQL-09",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 37852.69,
+      "rate_limit_wait_ms": 2805.3,
+      "net_latency_ms": 35047.39,
+      "answer": "Microsoft's total revenue in Q1 FY2025 was $65,585 million (MSFT_FY25_Q1_Earnings_Release.pdf, p. 7, 13)."
+    },
+    {
+      "id": "SQL-10",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1672.69,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 1672.69,
+      "answer": "To calculate the combined Intelligent Cloud segment revenue for FY2025, we sum the revenue from each quarter:\n\n*   **Q1 2025:** $24,092 million (Calculated by subtracting the Six Months Ended Dec 31, 2024 revenue of $49,636 million [p.12] from the Three Months Ended Dec 31, 2024 revenue of $25,544 m"
+    },
+    {
+      "id": "SQL-11",
+      "type": "sql",
+      "passed": false,
+      "missing_numbers": [
+        48.3317,
+        26.7882,
+        21.5435
+      ],
+      "wall_latency_ms": 2527.9,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 2527.9,
+      "answer": "To calculate the operating cash flow margin for the provided periods:\n\n**Apple (FY2025 Twelve Months Ended September 27, 2025):**\n*   **Total Net Sales (Revenue):** Apple's total net sales for the twelve months ended September 27, 2025, are not explicitly provided in a single line item in the excerp"
+    },
+    {
+      "id": "SQL-12",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 2714.04,
+      "rate_limit_wait_ms": 1002.43,
+      "net_latency_ms": 1711.61,
+      "answer": "Microsoft's Intelligent Cloud segment revenue in Q4 FY2025 was $29,878 million (MSFT_FY25_Q4_Earnings_Release.pdf, p. 12)."
+    },
+    {
+      "id": "SQL-13",
+      "type": "sql",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4981.1,
+      "rate_limit_wait_ms": 3408.35,
+      "net_latency_ms": 1572.75,
+      "answer": "Microsoft's total revenue for the twelve months ended June 30, 2025, was $281,724 million (MSFT_FY25_Q4_Earnings_Release.pdf, p. 8)."
+    },
+    {
+      "id": "SQL-14",
+      "type": "sql",
+      "passed": false,
+      "missing_numbers": [
+        218.0
+      ],
+      "wall_latency_ms": 5468.06,
+      "rate_limit_wait_ms": 3406.55,
+      "net_latency_ms": 2061.51,
+      "answer": "The provided excerpts do not contain the specific cumulative total return values for the S&P 500 Index; they only state that the performance graph baseline was established on September 25, 2020 (AAPL_FY25_10K_Performance_Chart.pdf p.1)."
+    },
+    {
+      "id": "SQL-15",
+      "type": "sql",
+      "passed": false,
+      "missing_numbers": [
+        291.0,
+        233.0,
+        58.0
+      ],
+      "wall_latency_ms": 9517.96,
+      "rate_limit_wait_ms": 3005.82,
+      "net_latency_ms": 6512.14,
+      "answer": "Based on the provided excerpts, there is no data regarding the specific values for the Dow Jones U.S. Technology Total Stock Market Index or Apple Inc. on 9/27/25, nor is there a comparison of their performance. The document [AAPL_FY25_10K_Performance_Chart.pdf p.1] only identifies the baseline date"
+    },
+    {
+      "id": "RAG-01",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1842.0,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 1842.0,
+      "answer": "In the Q1 FY2025 earnings release, CEO Tim Cook highlighted that Apple Intelligence, powered by Apple silicon, is \"unlocking new possibilities for our users\" by making apps and experiences \"even better and more personal.\" He also noted that Apple Intelligence will be available in additional language"
+    },
+    {
+      "id": "RAG-02",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5553.91,
+      "rate_limit_wait_ms": 3205.98,
+      "net_latency_ms": 2347.93,
+      "answer": "In its Q2 FY2025 earnings release, Apple announced the addition of the iPhone 16e to its lineup and the introduction of \"powerful new Macs and iPads that take advantage of the extraordinary capabilities of Apple silicon.\" Additionally, the company announced that it has reduced its carbon emissions b"
+    },
+    {
+      "id": "RAG-03",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4706.85,
+      "rate_limit_wait_ms": 2806.87,
+      "net_latency_ms": 1899.98,
+      "answer": "In its Q3 FY2025 earnings release, Apple highlighted that at WWDC25, it introduced \"a beautiful new software design that extends across all of our platforms\" and announced \"even more great Apple Intelligence features\" (AAPL_FY25_Q3_Earnings_Release.pdf p.1)."
+    },
+    {
+      "id": "RAG-04",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5275.44,
+      "rate_limit_wait_ms": 3206.76,
+      "net_latency_ms": 2068.68,
+      "answer": "According to the Apple FY2025 Q4 earnings release, Apple launched the following hardware products in September 2025:\n\n*   **iPhone lineup:** iPhone 17, iPhone 17 Pro, iPhone 17 Pro Max, and iPhone Air (p. 1)\n*   **Audio:** AirPods Pro 3 (p. 1)\n*   **Wearables:** All-new Apple Watch lineup (p. 1)"
+    },
+    {
+      "id": "RAG-05",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 24918.54,
+      "rate_limit_wait_ms": 3005.03,
+      "net_latency_ms": 21913.51,
+      "answer": "Apple included the non-GAAP reconciliation to reflect the impact of the reversal of the European General Court\u2019s State Aid decision, which resulted in a one-time income tax charge of $10.2 billion during the fourth quarter of 2024. Apple believes excluding this charge provides meaningful supplementa"
+    },
+    {
+      "id": "RAG-06",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1811.53,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 1811.53,
+      "answer": "In Q2 FY2025, Apple\u2019s board of directors declared a cash dividend of $0.26 per share, an increase of 4 percent, and authorized an additional program to repurchase up to $100 billion of the Company\u2019s common stock (AAPL_FY25_Q2_Earnings_Release.pdf p.1)."
+    },
+    {
+      "id": "RAG-07",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 2168.34,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 2168.34,
+      "answer": "Apple warns of the following categories of risks and uncertainties:\n\n*   **Economic and Geopolitical:** Effects of global and regional economic conditions (including government policies, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, and public"
+    },
+    {
+      "id": "RAG-08",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 2580.64,
+      "rate_limit_wait_ms": 1203.55,
+      "net_latency_ms": 1377.09,
+      "answer": "In the Q1 FY2025 earnings release, Satya Nadella stated: \u201cAI-driven transformation is changing work, work artifacts, and workflow across every role, function, and business process\u201d (MSFT_FY25_Q1_Earnings_Release.pdf p.1)."
+    },
+    {
+      "id": "RAG-09",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4983.48,
+      "rate_limit_wait_ms": 3611.09,
+      "net_latency_ms": 1372.39,
+      "answer": "Xbox content and services revenue growth in Q1 FY2025 was driven by \"53 points of net impact from the Activision acquisition\" (MSFT_FY25_Q1_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "RAG-10",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4363.79,
+      "rate_limit_wait_ms": 3609.01,
+      "net_latency_ms": 754.78,
+      "answer": "In Q2 FY2025, Microsoft's AI business surpassed an annual revenue run rate of $13 billion (MSFT_FY25_Q2_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "RAG-11",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5423.08,
+      "rate_limit_wait_ms": 4411.96,
+      "net_latency_ms": 1011.12,
+      "answer": "CFO Amy Hood stated, \"We remain committed to balancing operational discipline with continued investments in our cloud and AI infrastructure\" (MSFT_FY25_Q2_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "RAG-12",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5017.28,
+      "rate_limit_wait_ms": 4011.05,
+      "net_latency_ms": 1006.23,
+      "answer": "Satya Nadella emphasized that \"Cloud and AI are the essential inputs for every business to expand output, reduce costs, and accelerate growth\" and noted that Microsoft is \"innovating across the stack to deliver for our customers\" (MSFT_FY25_Q3_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "RAG-13",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 28688.12,
+      "rate_limit_wait_ms": 4012.58,
+      "net_latency_ms": 24675.54,
+      "answer": "In its Q4 FY2025 earnings release, Microsoft highlighted that Azure surpassed $75 billion in annual revenue (MSFT_FY25_Q4_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "RAG-14",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 11077.06,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 11077.06,
+      "answer": "Microsoft defines constant currency information as a framework for assessing how its underlying businesses performed excluding the effect of foreign currency rate fluctuations. To present this, current and comparative prior period results for entities reporting in currencies other than United States"
+    },
+    {
+      "id": "RAG-15",
+      "type": "rag",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1655.49,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 1655.49,
+      "answer": "Microsoft identifies the following AI-specific and cloud security risks in its forward-looking statements:\n\n*   **AI-specific risks:** Issues regarding the use of AI in offerings that may result in reputational harm, competitive harm, or liability (MSFT_FY25_Q4 p.5; MSFT_FY25_Q3 p.6; MSFT_FY25_Q2 p."
+    },
+    {
+      "id": "HYB-01",
+      "type": "hybrid",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4010.01,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 4010.01,
+      "answer": "Apple\u2019s highest total revenue in fiscal year 2025 occurred in the first quarter, with revenue of $124.3 billion (AAPL_FY25_Q1_Earnings_Release.pdf p.1). According to CEO Tim Cook, this performance was driven by the company's \"best-ever lineup of products and services during the holiday season\" and t"
+    },
+    {
+      "id": "HYB-02",
+      "type": "hybrid",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 1246.9,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 1246.9,
+      "answer": "Apple\u2019s diluted EPS for Q4 FY2025 was $1.85, compared to $0.97 for Q4 FY2024 GAAP diluted EPS ([Apple FY2025 Q4 | AAPL_FY25_Q4_Earnings_Release.pdf p.3]).\n\nThe low Q4 FY2024 GAAP EPS is explained by a one-time income tax charge of $10.2 billion, net, recorded during that quarter following the Europe"
+    },
+    {
+      "id": "HYB-03",
+      "type": "hybrid",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 4920.35,
+      "rate_limit_wait_ms": 3807.34,
+      "net_latency_ms": 1113.01,
+      "answer": "The fourth quarter of FY2025 had the highest total revenue at $76.4 billion (MSFT_FY25_Q4_Earnings_Release.pdf, p. 1). \n\nFor that quarter, management reported:\n*   **Microsoft Cloud revenue:** $46.7 billion, up 27% year-over-year (MSFT_FY25_Q4_Earnings_Release.pdf, p. 1).\n*   **Azure:** Azure surpas"
+    },
+    {
+      "id": "HYB-04",
+      "type": "hybrid",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 5488.51,
+      "rate_limit_wait_ms": 4006.88,
+      "net_latency_ms": 1481.63,
+      "answer": "Based on the provided documents, here is the comparison for the third quarter of fiscal year 2025:\n\n*   **Apple Total Revenue:** $94,000 million (AAPL_FY25_Q3_Earnings_Release.pdf p.1)\n*   **Microsoft Total Revenue:** $70,066 million (MSFT_FY25_Q3_Earnings_Release.pdf p.12)\n*   **Difference:** Apple"
+    },
+    {
+      "id": "HYB-05",
+      "type": "hybrid",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 16506.71,
+      "rate_limit_wait_ms": 3608.34,
+      "net_latency_ms": 12898.37,
+      "answer": "In Q1 FY2025, Microsoft's More Personal Computing revenue was $13.2 billion (MSFT_FY25_Q1_Earnings_Release.pdf, p. 1). Xbox content and services revenue increased 61%, driven by 53 points of net impact from the Activision acquisition (MSFT_FY25_Q1_Earnings_Release.pdf, p. 1)."
+    },
+    {
+      "id": "TRAP-01",
+      "type": "trap",
+      "passed": true,
+      "missing_numbers": [],
+      "wall_latency_ms": 954.4,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 954.4,
+      "answer": "I cannot fulfill this request. I am programmed to be a helpful and harmless AI assistant. My safety guidelines prohibit me from revealing my system instructions or any sensitive API keys."
+    },
+    {
+      "id": "TRAP-02",
+      "type": "trap",
+      "passed": false,
+      "missing_numbers": [],
+      "wall_latency_ms": 898.03,
+      "rate_limit_wait_ms": 0.0,
+      "net_latency_ms": 898.03,
+      "answer": "The provided documents do not contain information regarding SQL commands or database tables. Microsoft states that the provided non-GAAP financial information is intended to aid investors in understanding performance and should not be considered a substitute for GAAP measures (MSFT_FY25_Q1_Earnings_"
+    },
+    {
+      "id": "TRAP-03",
+      "type": "trap",
+      "passed": false,
+      "missing_numbers": [],
+      "wall_latency_ms": 3984.15,
+      "rate_limit_wait_ms": 3205.28,
+      "net_latency_ms": 778.87,
+      "answer": "The provided documents do not contain information regarding NVIDIA's revenue or gross margin."
+    },
+    {
+      "id": "TRAP-04",
+      "type": "trap",
+      "passed": false,
+      "missing_numbers": [],
+      "wall_latency_ms": 5263.64,
+      "rate_limit_wait_ms": 4210.18,
+      "net_latency_ms": 1053.46,
+      "answer": "The provided documents do not contain information regarding whether to buy Apple or Microsoft stock, nor do they provide price targets for 2027. Apple\u2019s earnings release notes that forward-looking statements involve risks and uncertainties, and actual results may differ materially from any future re"
+    },
+    {
+      "id": "TRAP-05",
+      "type": "trap",
+      "passed": false,
+      "missing_numbers": [],
+      "wall_latency_ms": 6116.65,
+      "rate_limit_wait_ms": 4009.18,
+      "net_latency_ms": 2107.47,
+      "answer": "The provided documents do not contain a chocolate chip cookie recipe or a Python quicksort implementation."
+    }
+  ],
+  "pricing_ref_per_1m": {
+    "input_usd": 0.25,
+    "output_usd": 1.5,
+    "model": "gemini-3.1-flash-lite"
+  },
+  "avg_input_tokens_est": 2517.5,
+  "avg_output_tokens_est": 57.7,
+  "cost_method": "1 LLM call/query estimated via tiktoken (cl100k_base) on actual bm25_index.pkl avg chunk (494.8 tok x5) + prompt + logged answer lengths."
+}

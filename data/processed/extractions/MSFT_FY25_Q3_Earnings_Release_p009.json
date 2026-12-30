@@ -1,0 +1,49 @@
+{
+  "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf",
+  "page_num": 9,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Net Income",
+      "value": 25824.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Net Income",
+      "value": 21939.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Comprehensive Income",
+      "value": 26607.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Comprehensive Income",
+      "value": 21453.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

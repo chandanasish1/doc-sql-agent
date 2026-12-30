@@ -1,0 +1,669 @@
+{
+  "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf",
+  "page_num": 9,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Cash and Cash Equivalents",
+      "value": 20840.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Cash and Cash Equivalents",
+      "value": 18315.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Short-term investments",
+      "value": 57588.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Short-term investments",
+      "value": 57228.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accounts receivable, net",
+      "value": 44148.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accounts receivable, net",
+      "value": 56924.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Inventories",
+      "value": 1626.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Inventories",
+      "value": 1246.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other current assets",
+      "value": 25724.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other current assets",
+      "value": 26021.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total current assets",
+      "value": 149926.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total current assets",
+      "value": 159734.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Property and equipment, net",
+      "value": 152863.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Property and equipment, net",
+      "value": 135591.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Operating lease right-of-use assets",
+      "value": 20528.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Operating lease right-of-use assets",
+      "value": 18961.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Equity and other investments",
+      "value": 15778.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Equity and other investments",
+      "value": 14600.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Goodwill",
+      "value": 119374.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Goodwill",
+      "value": 119220.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Intangible assets, net",
+      "value": 26751.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Intangible assets, net",
+      "value": 27597.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other long-term assets",
+      "value": 37793.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other long-term assets",
+      "value": 36460.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Assets",
+      "value": 523013.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Assets",
+      "value": 512163.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accounts payable",
+      "value": 22768.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accounts payable",
+      "value": 21996.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Short-term debt",
+      "value": 0.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Short-term debt",
+      "value": 6693.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Current portion of long-term debt",
+      "value": 2249.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Current portion of long-term debt",
+      "value": 2249.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accrued compensation",
+      "value": 8326.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accrued compensation",
+      "value": 12564.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Short-term income taxes",
+      "value": 9717.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Short-term income taxes",
+      "value": 5017.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Short-term unearned revenue",
+      "value": 53026.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Short-term unearned revenue",
+      "value": 57582.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other current liabilities",
+      "value": 19114.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other current liabilities",
+      "value": 19185.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total current liabilities",
+      "value": 115200.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total current liabilities",
+      "value": 125286.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Long-term debt",
+      "value": 42868.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Long-term debt",
+      "value": 42688.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Long-term income taxes",
+      "value": 24452.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Long-term income taxes",
+      "value": 27931.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Long-term unearned revenue",
+      "value": 2663.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Long-term unearned revenue",
+      "value": 2602.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Deferred income taxes",
+      "value": 2581.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Deferred income taxes",
+      "value": 2618.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Operating lease liabilities",
+      "value": 16361.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Operating lease liabilities",
+      "value": 15497.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Other long-term liabilities",
+      "value": 31165.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other long-term liabilities",
+      "value": 27064.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Liabilities",
+      "value": 235290.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Liabilities",
+      "value": 243686.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Common stock and paid-in capital",
+      "value": 102976.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Common stock and paid-in capital",
+      "value": 100923.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Retained earnings",
+      "value": 188929.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Retained earnings",
+      "value": 173144.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Accumulated other comprehensive loss",
+      "value": -4182.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Accumulated other comprehensive loss",
+      "value": -5590.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total Stockholders Equity",
+      "value": 287723.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Stockholders Equity",
+      "value": 268477.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q1",
+      "metric_name": "Total liabilities and stockholders' equity",
+      "value": 523013.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total liabilities and stockholders' equity",
+      "value": 512163.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q1_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

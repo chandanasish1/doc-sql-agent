@@ -1,0 +1,210 @@
+{
+  "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf",
+  "page_num": 12,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Total Revenue",
+      "value": 76441.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Revenue",
+      "value": 64727.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Total Revenue",
+      "value": 281724.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Total Revenue",
+      "value": 245122.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Operating Income",
+      "value": 34323.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Operating Income",
+      "value": 27925.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Operating Income",
+      "value": 128528.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Operating Income",
+      "value": 109433.0,
+      "unit": "USD Millions",
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Productivity and Business Processes",
+      "revenue": 33112.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Productivity and Business Processes",
+      "revenue": 28627.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Productivity and Business Processes",
+      "revenue": 120810.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Productivity and Business Processes",
+      "revenue": 106820.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Intelligent Cloud",
+      "revenue": 29878.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Intelligent Cloud",
+      "revenue": 23785.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Intelligent Cloud",
+      "revenue": 106265.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Intelligent Cloud",
+      "revenue": 87464.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "More Personal Computing",
+      "revenue": 13451.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "More Personal Computing",
+      "revenue": 12315.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "More Personal Computing",
+      "revenue": 54649.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "More Personal Computing",
+      "revenue": 50838.0,
+      "yoy_growth_pct": null,
+      "page_num": 12,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "chart_datapoints": [],
+  "errors": []
+}

@@ -1,0 +1,89 @@
+{
+  "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf",
+  "page_num": 3,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q2",
+      "metric_name": "Total Revenue",
+      "value": 62020.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q2",
+      "metric_name": "Operating Income",
+      "value": 27032.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q2",
+      "metric_name": "Net Income",
+      "value": 21870.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q2",
+      "metric_name": "Diluted EPS",
+      "value": 2.93,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "metric_name": "Total Revenue",
+      "value": 69632.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "metric_name": "Operating Income",
+      "value": 31653.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "metric_name": "Net Income",
+      "value": 24108.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q2",
+      "metric_name": "Diluted EPS",
+      "value": 3.23,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q2_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

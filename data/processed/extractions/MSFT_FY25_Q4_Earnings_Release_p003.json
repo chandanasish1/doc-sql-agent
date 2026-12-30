@@ -1,0 +1,49 @@
+{
+  "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf",
+  "page_num": 3,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Total Revenue",
+      "value": 281700.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Operating Income",
+      "value": 128500.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 101800.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Diluted EPS",
+      "value": 13.64,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

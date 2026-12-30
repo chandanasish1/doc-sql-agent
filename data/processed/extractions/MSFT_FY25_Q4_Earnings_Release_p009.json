@@ -1,0 +1,249 @@
+{
+  "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf",
+  "page_num": 9,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Net Income",
+      "value": 27233.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Net Income",
+      "value": 22036.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 101832.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 88136.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Net change related to derivatives",
+      "value": -9.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Net change related to derivatives",
+      "value": -4.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Net change related to derivatives",
+      "value": -5.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Net change related to derivatives",
+      "value": 24.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Net change related to investments",
+      "value": 444.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Net change related to investments",
+      "value": 88.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Net change related to investments",
+      "value": 1574.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Net change related to investments",
+      "value": 957.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Translation adjustments and other",
+      "value": 1051.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Translation adjustments and other",
+      "value": -239.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Translation adjustments and other",
+      "value": 674.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Translation adjustments and other",
+      "value": -228.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Other comprehensive income (loss)",
+      "value": 1486.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Other comprehensive income (loss)",
+      "value": -155.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Other comprehensive income (loss)",
+      "value": 2243.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Other comprehensive income (loss)",
+      "value": 753.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Comprehensive income",
+      "value": 28719.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Comprehensive income",
+      "value": 21881.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Comprehensive income",
+      "value": 104075.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Comprehensive income",
+      "value": 88889.0,
+      "unit": "USD Millions",
+      "page_num": 9,
+      "source_doc": "MSFT_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

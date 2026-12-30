@@ -1,0 +1,190 @@
+{
+  "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf",
+  "page_num": 8,
+  "financial_metrics": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Total Revenue",
+      "value": 70066.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Total Revenue",
+      "value": 61858.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Cost of Revenue",
+      "value": 21919.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Cost of Revenue",
+      "value": 18505.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Gross Profit",
+      "value": 48147.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Gross Profit",
+      "value": 43353.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "R&D Expense",
+      "value": 8198.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "R&D Expense",
+      "value": 7653.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Operating Income",
+      "value": 32000.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Operating Income",
+      "value": 27581.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Net Income",
+      "value": 25824.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Net Income",
+      "value": 21939.0,
+      "unit": "USD Millions",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "metric_name": "Diluted EPS",
+      "value": 3.46,
+      "unit": "USD",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "metric_name": "Diluted EPS",
+      "value": 2.94,
+      "unit": "USD",
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "segment_name": "Product",
+      "revenue": 15319.0,
+      "yoy_growth_pct": null,
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "segment_name": "Product",
+      "revenue": 17080.0,
+      "yoy_growth_pct": null,
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2025,
+      "quarter": "Q3",
+      "segment_name": "Service and other",
+      "revenue": 54747.0,
+      "yoy_growth_pct": null,
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    },
+    {
+      "company": "Microsoft",
+      "fiscal_year": 2024,
+      "quarter": "Q3",
+      "segment_name": "Service and other",
+      "revenue": 44778.0,
+      "yoy_growth_pct": null,
+      "page_num": 8,
+      "source_doc": "MSFT_FY25_Q3_Earnings_Release.pdf"
+    }
+  ],
+  "chart_datapoints": [],
+  "errors": []
+}

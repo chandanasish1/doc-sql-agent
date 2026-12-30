@@ -1,0 +1,43 @@
+{
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "num_ctx": 4096,
+  "flash_attention": true,
+  "results": [
+    {
+      "kv_cache_type": "f16",
+      "flash_attention": true,
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "num_ctx": 4096,
+      "queries": 5,
+      "gpu_check": "100% GPU",
+      "peak_vram_mb": 3491.0,
+      "avg_prefill_tok_per_s": 1476.12,
+      "avg_decode_tok_per_s": 85.48,
+      "ollama_ps_line": "qwen2.5:3b-instruct-q4_K_M    357c53fb659c    2.2 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "kv_cache_type": "q8_0",
+      "flash_attention": true,
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "num_ctx": 4096,
+      "queries": 5,
+      "gpu_check": "100% GPU",
+      "peak_vram_mb": 3451.0,
+      "avg_prefill_tok_per_s": 1634.44,
+      "avg_decode_tok_per_s": 82.14,
+      "ollama_ps_line": "qwen2.5:3b-instruct-q4_K_M    357c53fb659c    2.1 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    },
+    {
+      "kv_cache_type": "q4_0",
+      "flash_attention": true,
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "num_ctx": 4096,
+      "queries": 5,
+      "gpu_check": "100% GPU",
+      "peak_vram_mb": 3414.0,
+      "avg_prefill_tok_per_s": 1339.31,
+      "avg_decode_tok_per_s": 79.81,
+      "ollama_ps_line": "qwen2.5:3b-instruct-q4_K_M    357c53fb659c    2.1 GB    100% GPU     4096       llamacpp    9 minutes from now"
+    }
+  ]
+}

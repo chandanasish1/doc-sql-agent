@@ -1,0 +1,189 @@
+{
+  "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf",
+  "page_num": 7,
+  "financial_metrics": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Income before provision for income taxes",
+      "value": 29610.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Provision for income taxes",
+      "value": 14874.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Net Income",
+      "value": 14736.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Diluted EPS",
+      "value": 0.97,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Shares used in computing diluted earnings per share",
+      "value": 15242.853,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Income before provision for income taxes",
+      "value": 29610.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Non-GAAP Provision for income taxes",
+      "value": 4628.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Non-GAAP Net Income",
+      "value": 24982.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Non-GAAP Diluted EPS",
+      "value": 1.64,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Income before provision for income taxes",
+      "value": 123485.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Provision for income taxes",
+      "value": 29749.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 93736.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Diluted EPS",
+      "value": 6.08,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Shares used in computing diluted earnings per share",
+      "value": 15408.095,
+      "unit": "Shares Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Income before provision for income taxes",
+      "value": 123485.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Non-GAAP Provision for income taxes",
+      "value": 19503.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Non-GAAP Net Income",
+      "value": 103982.0,
+      "unit": "USD Millions",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Non-GAAP Diluted EPS",
+      "value": 6.75,
+      "unit": "USD",
+      "page_num": 7,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [],
+  "chart_datapoints": [],
+  "errors": []
+}

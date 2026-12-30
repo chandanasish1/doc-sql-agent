@@ -1,0 +1,650 @@
+{
+  "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf",
+  "page_num": 3,
+  "financial_metrics": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Total Revenue",
+      "value": 102466.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Total Revenue",
+      "value": 94930.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Total Revenue",
+      "value": 416161.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Total Revenue",
+      "value": 391035.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Gross Profit",
+      "value": 48341.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Gross Profit",
+      "value": 43879.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Gross Profit",
+      "value": 195201.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Gross Profit",
+      "value": 180683.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "R&D Expense",
+      "value": 8866.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "R&D Expense",
+      "value": 7765.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "R&D Expense",
+      "value": 34550.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "R&D Expense",
+      "value": 31370.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Operating Income",
+      "value": 32427.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Operating Income",
+      "value": 29591.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Operating Income",
+      "value": 133050.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Operating Income",
+      "value": 123216.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Net Income",
+      "value": 27466.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Net Income",
+      "value": 14736.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 112010.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Net Income",
+      "value": 93736.0,
+      "unit": "USD Millions",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "metric_name": "Diluted EPS",
+      "value": 1.85,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "metric_name": "Diluted EPS",
+      "value": 0.97,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "metric_name": "Diluted EPS",
+      "value": 7.46,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "metric_name": "Diluted EPS",
+      "value": 6.08,
+      "unit": "USD",
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "segment_revenue": [
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Americas",
+      "revenue": 44192.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Americas",
+      "revenue": 41664.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Americas",
+      "revenue": 178353.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Americas",
+      "revenue": 167045.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Europe",
+      "revenue": 28703.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Europe",
+      "revenue": 24924.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Europe",
+      "revenue": 111032.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Europe",
+      "revenue": 101328.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Greater China",
+      "revenue": 14493.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Greater China",
+      "revenue": 15033.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Greater China",
+      "revenue": 64377.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Greater China",
+      "revenue": 66952.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Japan",
+      "revenue": 6636.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Japan",
+      "revenue": 5926.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Japan",
+      "revenue": 28703.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Japan",
+      "revenue": 25052.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Rest of Asia Pacific",
+      "revenue": 8442.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Rest of Asia Pacific",
+      "revenue": 7383.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Rest of Asia Pacific",
+      "revenue": 33696.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Rest of Asia Pacific",
+      "revenue": 30658.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "iPhone",
+      "revenue": 49025.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "iPhone",
+      "revenue": 46222.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "iPhone",
+      "revenue": 209586.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "iPhone",
+      "revenue": 201183.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Mac",
+      "revenue": 8726.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Mac",
+      "revenue": 7744.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Mac",
+      "revenue": 33708.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Mac",
+      "revenue": 29984.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "iPad",
+      "revenue": 6952.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "iPad",
+      "revenue": 6950.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "iPad",
+      "revenue": 28023.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "iPad",
+      "revenue": 26694.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Wearables, Home and Accessories",
+      "revenue": 9013.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Wearables, Home and Accessories",
+      "revenue": 9042.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Wearables, Home and Accessories",
+      "revenue": 35686.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Wearables, Home and Accessories",
+      "revenue": 37005.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "Q4",
+      "segment_name": "Services",
+      "revenue": 28750.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "Q4",
+      "segment_name": "Services",
+      "revenue": 24972.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2025,
+      "quarter": "FY",
+      "segment_name": "Services",
+      "revenue": 109158.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    },
+    {
+      "company": "Apple",
+      "fiscal_year": 2024,
+      "quarter": "FY",
+      "segment_name": "Services",
+      "revenue": 96169.0,
+      "yoy_growth_pct": null,
+      "page_num": 3,
+      "source_doc": "AAPL_FY25_Q4_Earnings_Release.pdf"
+    }
+  ],
+  "chart_datapoints": [],
+  "errors": []
+}
